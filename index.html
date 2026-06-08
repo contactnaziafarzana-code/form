@@ -8,9 +8,89 @@
 </head>
 <body>
 
+    <div class="container">
+     
+        <div class="right-side">
+
+              <div class="text-section">
+    <h2>Creating a Sign-Up Form!</h2>
+
+    <p>This is a demo sign-up form. Sign up <em>now</em> to test if it works.</p>
+
+    <p>You <em>know</em> you have to.</p>
+  </div>
+
+  <div class="form-card">
+        <h3>Let’s try this!</h3>
+
+            <form id="signup-form">
+
+                      <div class="inputs-grid">
+
+                                <div class="input-row">
+
+                                              <label for="first-name">FIRST NAME</label>
+          <input type="text" id="first-name" name="first-name" required>
+          
+
+                    <label for="last-name">LAST NAME</label>
+          <input type="text" id="last-name" name="last-name" required>
+
+
+        </div>
+
+                <div class="input-row">
+          <label for="email">EMAIL</label>
+          <input type="email" id="email" name="email" required>
+          <label for="phone">PHONE NUMBER</label>
+          <input type="tel" id="phone" name="phone" required pattern="[0-9]+" maxlength="11" title="Please enter only numbers">
+         </div>
+
+                <div class="input-row">
+          <label for="password">PASSWORD</label>
+          <input type="password" id="password" name="password" required minlength="6">
+          <label for="confirm-password">CONFIRM PASSWORD</label>
+          <input type="password" id="confirm-password" name="confirm-password" required minlength="6">
+        </div>
+
+      </div>
+
+
+            <button type="submit" id="create-account">Create Account</button>
+
+
+    </form>
+</div>
+        <p class="login-text">Already have an account? <a href="#" id="login-link">Log in</a></p>
 
 
 
-    
+
+</div>
+
+        <div class="left-side">
+                <div class="logo-bar">
+      <img src="img/odin-lined.png" alt="Odin Logo">
+      <span>ODIN</span>
+    </div>
+
+        <p class="photo-credit">Photo by <a href="https://unsplash.com/@photographer-name" target="_blank">Photographer Name</a> on Unsplash</p>
+
+
+        </div>
+
+        
+
+
+
+
+
+
+
+    </div>
+
+
+
+
 </body>
 </html>
